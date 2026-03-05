@@ -10,7 +10,7 @@ import TestimonialCardFive from '@/components/sections/testimonial/TestimonialCa
 import FaqDouble from '@/components/sections/faq/FaqDouble';
 import ContactText from '@/components/sections/contact/ContactText';
 import FooterSimple from '@/components/sections/footer/FooterSimple';
-import { Award, MapPin, TrendingUp, Users, Zap, Sparkles } from 'lucide-react';
+import { Award, MapPin, TrendingUp, Users, Zap, Sparkles, Shield } from 'lucide-react';
 
 export default function LandingPage() {
   return (
@@ -44,7 +44,7 @@ export default function LandingPage() {
           title="Dominate Local Search in 90-120 Days"
           description="RevFlow guarantees your business reaches the top #3 rankings on Google Local Search. We're the only local SEO agency that puts results first with a proven track record."
           tag="Guaranteed Results"
-          tagIcon={Zap}
+          tagIcon={Shield}
           background={{ variant: "sparkles-gradient" }}
           buttons={[
             { text: "Get Your Free Audit", href: "contact" },
