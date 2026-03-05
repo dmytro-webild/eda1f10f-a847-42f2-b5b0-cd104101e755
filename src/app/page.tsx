@@ -42,7 +42,7 @@ export default function LandingPage() {
       <div id="hero" data-section="hero">
         <HeroBillboard
           title="Dominate Local Search in 90-120 Days"
-          description="RevFlow guarantees your business reaches the top #3 rankings on Google Local Search. We're the only local SEO agency that puts results first with a proven track record."
+          description="RevFlow guarantees your business reaches the top #3 rankings on Google Local Search with our 100% success rate. We're the only local SEO agency that puts results first with a proven track record that never fails."
           tag="Guaranteed Results"
           tagIcon={Shield}
           background={{ variant: "sparkles-gradient" }}
